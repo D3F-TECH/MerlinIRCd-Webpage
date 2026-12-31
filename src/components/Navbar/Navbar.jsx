@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import logo from '../../assets/logo.png';
+import logo from '../../assets/logo2.png';
 import './Navbar.css';
 
 const navigation = [
@@ -12,20 +12,8 @@ const navigation = [
     href: '#protocol'
   },
   {
-    label: 'Project images',
-    href: '#project-images'
-  },
-  {
-    label: 'Sanasto',
-    href: '#sanasto'
-  },
-  {
-    label: 'LICENCE',
-    href: '#licence'
-  },
-  {
     label: 'GitHub',
-    href: 'https://github.com/coderinna/IRIS-Webpage'
+    href: 'https://github.com/D3F-TECH/MerlinIRCd'
   }
 ];
 
@@ -62,8 +50,7 @@ const toggleDocumentation = () => {
             handleLinkClick();
           }}
         >
-          <img src={logo} alt="IRIS logo" />
-          <span>IRIS</span>
+          <img src={logo} alt="MERLIN logo" />
         </a>
 
         {!isDocumentSectionOpen && (
