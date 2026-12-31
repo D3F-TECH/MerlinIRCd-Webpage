@@ -1,34 +1,12 @@
-# 🌸 MERLIN IRCd Webpage
+# MerlinIRCd Webpage
 
 <p align="center">
 
  <a href="https://MERLIN.codetar.fi">MERLIN WEBPAGE</a> 
 &nbsp;&nbsp;·&nbsp;&nbsp; <a href="LICENSE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
- <a href="https://MERLIN.codetar.fi">MERLIN WEBPAGE</a> 
-&nbsp;&nbsp;·&nbsp;&nbsp; <a href="./LICENCE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
-<a href="./NETWORK.md">MERLIN DISTRIBUTED NETWORK</a> &nbsp;&nbsp;·&nbsp;&nbsp;
- <a href="./PROTOCOL.md">MERLIN S2S PROTOCOL</a>
-  <a href="./SANASTO.md">SANASTO</a>
   </p>
 
-
-> **Classic IRC on the outside.  
-> MERLIN Protocol on the inside.**
-
-
-Sivusto esittelee **MERLIN IRC -projektin**, johon kuuluvat **MERLIN IRCd, MERLIN S2S -protokolla** sekä niiden muodostama hajautettu **MERLIN-verkkoarkkitehtuuri**.
-
-
-MERLIN on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa perinteinen IRC yhdistyy moderniin hajautettuun verkkorakenteeseen MERLIN S2S -protokollan ja sitä hyödyntävän verkkokerroksen kautta.
-
-## Projektin nykytila
-
-* Aloitus kehitysvuosi: 2026
-* Kehitystila: **Aktiivinen**
-* Verkon tila: **Suljetun yhteisön** käytössä tällä hetkellä
-* Repository: **Yksityinen**
-* Omistaja: Tämän repositorion omistaja
-* Kehittäjä: Tämän  repositorion omistaja
+Sivusto esittelee **MERLIN IRCd** eli IRC-daemondin, **oman S2S -protokolla** sekä niiden muodostaman **hajautettu verkkoarkkitehtuuri** kokonaisuuden.
 
 
 ```text
@@ -136,17 +114,3 @@ MERLIN on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jos
       └─────────────┘      └─────────────┘      └─────────────┘
 
 ```
-
-## 📄 License
-
-**Coderinna Proprietary License 1.0**
-
-This project is proprietary software owned by **Coderinna**.
-
-No rights are granted to copy, modify, distribute, sublicense, sell, or create derivative works from this project.
-
-Commercial, organizational, corporate, hosted, SaaS, and other third-party use is **not permitted** without prior written permission from Coderinna.
-
-All rights are reserved unless explicitly granted in writing.
-
-For the complete terms, see the [`LICENSE`](./LICENSE) file.
