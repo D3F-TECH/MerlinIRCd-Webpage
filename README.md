@@ -58,7 +58,7 @@ Sivusto esittelee **MERLIN IRCd** eli IRC-daemondin, **oman S2S -protokolla** se
                             │
                             ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                              MERLIN IRCd                                       │
+│                                   IRCd                                       │
 │                                                                              │
 │                         Classic IRC Protocol                                 │
 │                                                                              │
@@ -98,11 +98,11 @@ Sivusto esittelee **MERLIN IRCd** eli IRC-daemondin, **oman S2S -protokolla** se
 │                 │                 │                 │                        │
 │                 ▼                 ▼                 ▼                        │
 │          ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐    │
-│          │   SERVICES   │  │ OBSERVABILITY│  │       MERLIN S2S            │    │
+│          │   SERVICES   │  │ OBSERVABILITY│  │      S2S            │    │
 │          │              │  │              │  │                          │    │
 │          │ NickServ     │  │ Logging      │  │ Link Manager             │    │
 │          │ ChanServ     │  │ Metrics      │  │ S2S Connections           │    │
-│          │ Oper/Admin   │  │ Telemetry    │  │ MERLIN Protocol            │    │
+│          │ Oper/Admin   │  │ Telemetry    │  │Protocol                   │    │
 │          │ Future       │  │ Health       │  │ Handshake                 │    │
 │          └──────────────┘  └──────────────┘  │ Authentication             │    │
 │                                              │ Capability negotiation     │    │
@@ -110,21 +110,21 @@ Sivusto esittelee **MERLIN IRCd** eli IRC-daemondin, **oman S2S -protokolla** se
 │                                              └──────────────┬────────────┘    │
 └─────────────────────────────────────────────────────────────┼────────────────┘
                                                               │
-                                                              │ MERLIN Protocol
+                                                              │  Protocol
                                                               ▼
                               ┌───────────────────────────────────────────────┐
-                              │                 MERLIN NETWORK                  │
+                              │                NETWORK                  │
                               │                                               │
                               │       ┌────────────┐      ┌────────────┐      │
-                              │       │  MERLIN IRC  │◄────►│  MERLIN IRC  │      │
-                              │       │  SERVER A  │ MERLIN│  SERVER B  │      │
+                              │       │  IRC        │◄────►│  IRC  │      │
+                              │       │  SERVER A  │       │  SERVER B  │      │
                               │       └──────┬─────┘      └──────┬─────┘      │
                               │              │                    │           │
-                              │              │       MERLIN        │           │
+                              │              │                     │           │
                               │              └──────────┬─────────┘           │
                               │                         ▼                     │
                               │                  ┌────────────┐               │
-                              │                  │  MERLIN IRC  │               │
+                              │                  │       IRC  │               │
                               │                  │  SERVER C  │               │
                               │                  └────────────┘               │
                               └───────────────────────────────────────────────┘
