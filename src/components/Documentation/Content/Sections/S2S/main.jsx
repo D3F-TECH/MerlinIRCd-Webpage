@@ -5,21 +5,21 @@ import S2SNavbar from './Texts/S2SNavbar.jsx';
 function S2S() {
   return (
     <section
-      id="iris_s2s"
+      id="MERLIN_s2s"
       className="documentation-section"
     >
       <span className="documentation-section-number">
         03
       </span>
 
-      <h1>IRIS S2S</h1>
+      <h1>MERLIN S2S</h1>
 
   <p>
-Tässä osiossa kuvataan, miten IRIS-palvelimet muodostavat hajautetun verkon ja kommunikoivat keskenään.
+Tässä osiossa kuvataan, miten MERLIN-palvelimet muodostavat hajautetun verkon ja kommunikoivat keskenään.
   </p>
 
   <p>
-IRIS-S2S-protokolla on toimii IRIS-verkon palvelinten välisen viestinnän perustana
+MERLIN-S2S-protokolla on toimii MERLIN-verkon palvelinten välisen viestinnän perustana
  ja mahdollistaa itsenäisten palvelinten liittymisen osaksi yhteistä verkkoa.
      </p>
   

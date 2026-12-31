@@ -1,16 +1,16 @@
-.iris-documentation {
+.MERLIN-documentation {
   min-height: 100vh;
   background: #242323;
   color: #eeebeb;
 }
 
-.iris-documentation-layout {
+.MERLIN-documentation-layout {
   display: grid;
   grid-template-columns: 250px minmax(0, 1fr);
   min-height: calc(100vh - 64px);
 }
 
-.iris-documentation-main {
+.MERLIN-documentation-main {
   min-width: 0;
   overflow: hidden;
 }
@@ -20,12 +20,12 @@
 }
 
 @media (max-width: 700px) {
-  .iris-documentation-layout {
+  .MERLIN-documentation-layout {
     display: block;
     min-height: calc(100vh - 56px);
   }
 
-  .iris-documentation-main {
+  .MERLIN-documentation-main {
     width: 100%;
   }
 }

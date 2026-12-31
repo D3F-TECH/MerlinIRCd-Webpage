@@ -4,7 +4,7 @@ function S2SOverview() {
 
       <h2>Hajautettu palvelinverkko</h2>
 <p>
-Hajautettu verkkotopologia tarkoittaa sitä, miten IRIS-verkon
+Hajautettu verkkotopologia tarkoittaa sitä, miten MERLIN-verkon
  palvelimet ovat yhteydessä toisiinsa ja miten ne tuntevat toisensa.</p>
 <p>
 Yhteyden asetuksiin kuuluvat muun
@@ -19,7 +19,7 @@ Yhteyden asetuksiin kuuluvat muun
   <tbody>
     <tr>
       <td><code>serverId</code></td>
-      <td>Palvelimen yksilöllinen tunniste IRIS-verkossa.</td>
+      <td>Palvelimen yksilöllinen tunniste MERLIN-verkossa.</td>
     </tr>
     <tr>
       <td>Palvelimen nimi</td>
@@ -45,7 +45,7 @@ Yhteyden asetuksiin kuuluvat muun
 </table>
 
       <p>
-        IRIS-verkon arkkitehtuuri perustuu itsenäisiin IRC-palvelimiin,
+        MERLIN-verkon arkkitehtuuri perustuu itsenäisiin IRC-palvelimiin,
         jotka muodostavat yhdessä hajautetun viestintäverkon. Jokainen
         palvelin vastaa omista paikallisista asiakkaistaan ja välittää
         tarvittavat tapahtumat muille verkkoon yhdistetyille palvelimille.
@@ -74,18 +74,18 @@ Yhteyden asetuksiin kuuluvat muun
 </p>
 
 <p>
-IRISissä tämä tarkoittaa käytännössä sitä, että S2S-protokolla huolehtii palvelinten välisestä viestinnästä, palvelinten esittelystä ja verkkotopologian synkronoinnista.
+MERLINissä tämä tarkoittaa käytännössä sitä, että S2S-protokolla huolehtii palvelinten välisestä viestinnästä, palvelinten esittelystä ja verkkotopologian synkronoinnista.
 </p>
 
 <h3 id="s2s-network-communication">Palvelinten välinen viestintä</h3>
       <p>
-        IRIS-S2S (Server-to-Server) on IRIS-verkon oma palvelinten välinen
-        tiedonsiirtoprotokolla. Sen avulla erilliset IRIS-palvelimet voivat
+        MERLIN-S2S (Server-to-Server) on MERLIN-verkon oma palvelinten välinen
+        tiedonsiirtoprotokolla. Sen avulla erilliset MERLIN-palvelimet voivat
         muodostaa yhteyksiä toisiinsa ja välittää tietoa verkon palvelinten
         välillä.
       </p>
 <p>
-  IRIS-verkon palvelimet kommunikoivat keskenään IRIS-S2S-protokollan
+  MERLIN-verkon palvelimet kommunikoivat keskenään MERLIN-S2S-protokollan
   mukaisilla viesteillä. Viestien avulla palvelimet välittävät toisilleen
   tietoja verkkoon liittyvistä tapahtumista, kuten käyttäjien liittymisistä,
   poistumisista, nimimerkkimuutoksista ja kanavatoiminnoista.

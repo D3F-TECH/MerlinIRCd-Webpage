@@ -18,7 +18,7 @@ function Security() {
       <h1>Tietoturva</h1>
 
       <p>
-        Tässä osiossa käsitellään IRIS IRCd:n tietoturvaa,
+        Tässä osiossa käsitellään MERLIN IRCd:n tietoturvaa,
         palvelinten välistä turvallista viestintää sekä IRC:n
         turvallista käyttöä.
       </p>

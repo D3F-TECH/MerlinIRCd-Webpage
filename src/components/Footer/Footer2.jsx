@@ -1,29 +1,29 @@
 
 import React from 'react';
-import './IrisVibeFooter.css';
+import './VibeFooter.css';
 
-const IrisVibeFooter = () => {
+const MERLINVibeFooter = () => {
   return (
-    <footer className="iris-vibe-footer">
-      <div className="iris-vibe-footer__content">
-        <div className="iris-vibe-footer__divider" />
-        
-        <div className="iris-vibe-footer__extra">
-          <div className="iris-vibe-footer__title">
-IRIS IRCd    <p className="iris-vibe-footer__text">
-Internet Reley Chat Daemond
-    </p>
+    <footer className="MERLIN-vibe-footer">
+      <div className="MERLIN-vibe-footer__content">
+        <div className="MERLIN-vibe-footer__divider" />
+
+        <div className="MERLIN-vibe-footer__extra">
+          <div className="MERLIN-vibe-footer__title">
+            MERLIN IRCd
           </div>
-          
-      
-          
-  <p className="iris-vibe-footer__vibe">
-  © {new Date().getFullYear()} IRIS IRCd. Kaikki oikeudet pidätetään.
-</p>
+
+          <p className="MERLIN-vibe-footer__text">
+            Internet Relay Chat Daemon
+          </p>
+
+          <p className="MERLIN-vibe-footer__vibe">
+            © {new Date().getFullYear()} MerlinIRCd. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
   );
 };
 
-export default IrisVibeFooter;
+export default MERLINVibeFooter;

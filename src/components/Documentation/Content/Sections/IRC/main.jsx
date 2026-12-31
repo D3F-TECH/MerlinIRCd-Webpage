@@ -23,7 +23,7 @@ function IRC() {
       <h1>IRC:n toiminta</h1>
 
       <p>
-        IRIS noudattaa käyttäjille tuttua perinteistä IRC-toimintamallia ulospäin.
+        MERLIN noudattaa käyttäjille tuttua perinteistä IRC-toimintamallia ulospäin.
         Se mahdollistaa reaaliaikaisen viestinnän ja kanavien hallinnan
         yleisillä IRC-asiakasohjelmilla.
       </p>

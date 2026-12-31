@@ -7,7 +7,7 @@ function S2SSecurity() {
       <h2>Palvelinten välinen tietoturva</h2>
 
       <p>
-        IRIS-S2S-protokollan tietoturva perustuu seuraaviin
+        MERLIN-S2S-protokollan tietoturva perustuu seuraaviin
         teknisiin mekanismeihin:
       </p>
 
@@ -22,7 +22,7 @@ function S2SSecurity() {
 <h3>Luottamus- ja valtuutusmalli</h3>
 
 <p>
-  Palvelinten tunnistamisen lisäksi hajautettu IRIS-verkko
+  Palvelinten tunnistamisen lisäksi hajautettu MERLIN-verkko
   tarvitsee erillisen luottamus- ja valtuutuskerroksen.
  {/* Nykyisessä toteutuksessa palvelinten tunnistaminen on
   toteutettu, mutta palvelinkohtainen valtuutus on vielä
@@ -50,13 +50,13 @@ Toteutuksen päällä on
 </p>
 
 <p>
-  Näin IRIS-verkosta voidaan muodostaa hallittu ja
+  Näin MERLIN-verkosta voidaan muodostaa hallittu ja
   ylläpitäjän määrittelemä kokonaisuus, jossa pelkkä
   yhteisen AUTH-salaisuuden tunteminen ei automaattisesti
   anna palvelimelle oikeutta liittyä verkkoon.
 </p>
 
-<h3>IRIS-S2S Security -moduuli</h3>
+<h3>MERLIN-S2S Security -moduuli</h3>
     
   
 <ol>
@@ -83,9 +83,9 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
       <h3>Palvelinten tunnistaminen (Authentication)</h3>
 
       <p>
-        IRIS-verkon jokaisella palvelimella on oma yksilöllinen
+        MERLIN-verkon jokaisella palvelimella on oma yksilöllinen
         palvelintunnisteensa (serverId). Tunnisteen avulla palvelin
-        voidaan yksilöidä IRIS-verkossa ja erottaa muista verkon
+        voidaan yksilöidä MERLIN-verkossa ja erottaa muista verkon
         palvelimista.
       </p>
 
@@ -141,10 +141,10 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
       <h3>Yhteyden muodostaminen ja kättely (Authorization)</h3>
 
       <p>
-        IRIS-S2S-yhteyden muodostaminen perustuu erilliseen
+        MERLIN-S2S-yhteyden muodostaminen perustuu erilliseen
         kättely- ja tunnistautumisprosessiin. Pelkkä TCP-yhteyden
         muodostaminen ei vielä oikeuta palvelinta liittymään
-        IRIS-verkkoon tai vaihtamaan verkon tilatietoja.
+        MERLIN-verkkoon tai vaihtamaan verkon tilatietoja.
       </p>
 
       <p>Kättely etenee neljän vaiheen kautta:</p>
@@ -177,7 +177,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
         Palvelimen tunnistautuminen perustuu palvelinidentiteettiin
         sidottuihin tunnistetietoihin. Näin tunnistetietoja ei
         voida käyttää vapaasti esiintymiseen toisena
-        IRIS-verkon palvelimena.
+        MERLIN-verkon palvelimena.
       </p>
 
       <p>
@@ -196,7 +196,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
       <h3>Yhteyden tilan validointi</h3>
 
       <p>
-        IRIS-S2S-yhteyden muodostumista hallitaan vaiheittaisella
+        MERLIN-S2S-yhteyden muodostumista hallitaan vaiheittaisella
         tilakoneella. Yhteyden tila määrittää, mitä protokollaviestejä
         kyseisessä vaiheessa voidaan vastaanottaa ja käsitellä.
       </p>
@@ -213,7 +213,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
       <p>
         Vastaanotetut S2S-kehykset tarkistetaan ennen niiden
         käsittelyä. Viestin rakenteen, sisältämien tietojen ja
-        yhteyden tilan tulee vastata IRIS-S2S-protokollan
+        yhteyden tilan tulee vastata MERLIN-S2S-protokollan
         määrittelyä.
       </p>
 
@@ -260,14 +260,14 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
 
       <p>
         Tarkistusten tarkoituksena on estää virheellisen tai
-        ristiriitaisen tiedon päätyminen IRIS-palvelimen sisäiseen
+        ristiriitaisen tiedon päätyminen MERLIN-palvelimen sisäiseen
         tilaan ja edelleen välittyminen muille verkon palvelimille.
       </p>
 
       <h4>Esittelyviestin validointi</h4>
 
 <p>
-  Palvelimen esittelyn yhteydessä IRIS tarkistaa myös
+  Palvelimen esittelyn yhteydessä MERLIN tarkistaa myös
   topologiatietojen kelpoisuuden. Ilmoitetun parent-palvelimen
   tulee vastata yhteyden toista päätä, ja hop count -arvon
   tulee olla positiivinen kokonaisluku.
@@ -276,7 +276,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
       <h3>Viestien järjestys ja sekvenssinumerot</h3>
 
       <p>
-        IRIS-S2S käyttää 64-bittisiä sekvenssinumeroita viestien
+        MERLIN-S2S käyttää 64-bittisiä sekvenssinumeroita viestien
         järjestyksen seuraamiseen. Sekvenssinumerot ylläpidetään
         yhteyskohtaisesti, joten jokaisella S2S-yhteydellä on
         oma lähetys- ja vastaanottosekvenssinsä.
@@ -307,7 +307,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
       <h3>Viestien kuittaukset (ACK)</h3>
 
       <p>
-        IRIS-S2S käyttää ACK-kuittausmekanismia palvelinten
+        MERLIN-S2S käyttää ACK-kuittausmekanismia palvelinten
         välisen viestinvälityksen seurantaan. Kun palvelin
         lähettää toiselle palvelimelle viestin, se tallentaa
         viestin tunnisteen odottavien kuittausten listaan.
@@ -325,7 +325,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
 
       <p>
         Jos kuittausta ei saada määritellyn aikarajan sisällä,
-        viesti jää ilman vahvistettua kuittausta. IRIS seuraa
+        viesti jää ilman vahvistettua kuittausta. MERLIN seuraa
         tällaisia keskeneräisiä kuittauksia aikakatkaisumekanismin
         avulla.
       </p>
@@ -349,7 +349,7 @@ NetworkPolicy ja ServerPolicy – verkon ja paikallisen palvelimen turvallisuuss
 **Delegation – saako palvelin esitellä uusia palvelimia?**
 Mahdollisia myöhemmin määriteltäviä oikeuksia:
 
-- `network.connect` – oikeus liittyä IRIS-verkkoon.
+- `network.connect` – oikeus liittyä MERLIN-verkkoon.
 - `network.introduce` – oikeus esitellä uusia palvelimia.
 - `network.route` – oikeus välittää verkkoliikennettä.
 - `network.sync` – oikeus osallistua verkkotilan synkronointiin.

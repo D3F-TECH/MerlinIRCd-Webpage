@@ -1,47 +1,34 @@
+
 .protocol-page {
   min-height: 100vh;
-  background:
-    radial-gradient(
-      circle at 50% 0%,
-      rgba(92, 125, 255, 0.12),
-      transparent 38%
-    ),
-    #080a0f;
-  color: #f3f5fa;
+  background: linear-gradient(180deg, #080f1c 0%, #000000 100%);
+  color: #e6edf5;
   padding-bottom: 100px;
 }
-
 
 .protocol-container {
   width: min(1100px, calc(100% - 40px));
   margin: 0 auto;
 }
 
-
 .protocol_section-card {
   position: relative;
   overflow: hidden;
-  padding:40px;
-  border-radius: 18px;
-  
+  padding: 40px;
+  border: 1px solid #263b55;
+  border-radius: 4px;
+  background: #080f1c;
 }
-
 
 .section-card {
   display: flex;
   align-items: flex-start;
   gap: 22px;
   padding: 30px;
-  border: 1px solid rgba(105, 130, 255, 0.2);
-  border-radius: 16px;
-  background:
-    linear-gradient(
-      135deg,
-      rgba(84, 111, 255, 0.08),
-      rgba(255, 255, 255, 0.02)
-    );
+  border: 1px solid #304963;
+  border-radius: 4px;
+  background: #0c1726;
 }
-
 
 .section-number {
   display: flex;
@@ -49,10 +36,10 @@
   justify-content: center;
   flex: 0 0 42px;
   height: 42px;
-  border: 1px solid rgba(120, 145, 255, 0.25);
-  border-radius: 10px;
-  background: rgba(90, 115, 255, 0.07);
-  color: #8197ff;
+  border: 1px solid #34516e;
+  border-radius: 4px;
+  background: #101f30;
+  color: #75b8ed;
   font-family: monospace;
   font-size: 13px;
   font-weight: 700;
@@ -60,13 +47,11 @@
 
 .section-kicker {
   display: block;
-  color: #718bff;
+  color: #5b9bd5;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.18em;
 }
-
-
 
 @media (max-width: 900px) {
   .protocol-hero-content {

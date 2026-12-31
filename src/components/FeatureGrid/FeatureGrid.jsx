@@ -12,7 +12,7 @@ function FeatureGrid() {
     },
     {
       icon: '🌐',
-      title: 'IRIS-S2S',
+      title: 'MERLIN-S2S',
       description: 'Oma protokolla palvelinten väliseen viestintään.'
     },
     {
@@ -25,14 +25,14 @@ function FeatureGrid() {
   return (
     <section className="features">
       <div className="features__header">
-        <p>IRIS IRCd</p>
+        <p>MERLIN IRCd</p>
 
         <h2>
           IRC, built <span>from scratch.</span>
         </h2>
 
         <div className="features__subtitle">
-          NODE.JS · IRC · IRIS-S2S
+          NODE.JS · IRC · MERLIN-S2S
         </div>
       </div>
 

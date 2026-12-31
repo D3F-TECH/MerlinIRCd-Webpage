@@ -37,7 +37,7 @@ function IRCMonitoring() {
       <h3 id="irc-recovery">Yhteyden katkeaminen ja palautuminen</h3>
 
       <p>
-        Palvelinten välisen yhteyden katketessa IRIS-verkon palvelimet
+        Palvelinten välisen yhteyden katketessa MERLIN-verkon palvelimet
         menettävät keskinäisen yhteyden. Tämä voi aiheuttaa verkon
         jakautumisen eli netsplit-tilanteen. Katkos näkyy käyttäjille
         palvelimelta poistuvien käyttäjien QUIT-ilmoituksina.
@@ -46,7 +46,7 @@ function IRCMonitoring() {
       <pre>{`*** käyttäjä has quit (Server connection lost)`}</pre>
 
       <p>
-        Yhteyden palauduttua IRIS pyrkii muodostamaan S2S-yhteyden uudelleen
+        Yhteyden palauduttua MERLIN pyrkii muodostamaan S2S-yhteyden uudelleen
         ja synkronoimaan verkon tilan. Synkronoinnissa huomioidaan esimerkiksi
         käyttäjät, kanavat ja niiden tilaan liittyvät muutokset, jotta verkon
         eri palvelimet voivat palautua yhtenäiseksi kokonaisuudeksi.
@@ -67,7 +67,7 @@ function IRCMonitoring() {
       <p>
         Yhteyden katkeamisen tai kanavalta poistumisen jälkeen käyttäjä
         voi liittyä kanavalle uudelleen JOIN-komennolla. Yhteyden palautumisen
-        jälkeen IRIS voi palauttaa käyttäjän kanavalle osana
+        jälkeen MERLIN voi palauttaa käyttäjän kanavalle osana
         yhteyden palautumisen ja synkronoinnin toimintaa.
       </p>
 

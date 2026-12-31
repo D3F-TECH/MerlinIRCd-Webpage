@@ -14,8 +14,8 @@ const features = [
     title: "Oma Frame Protokolla",
     paragraphs: [
       <>
-        IRIS käyttää omaa binääristä viestikehysrakennetta,
-        IRIS Frame Protokollaa. Se määrittelee IRIS palvelinten
+        MERLIN käyttää omaa binääristä viestikehysrakennetta,
+        MERLIN Frame Protokollaa. Se määrittelee MERLIN palvelinten
         välisen tiedonsiirron rakenteen, viestityypit ja
         viestien käsittelyn.
       </>,
@@ -31,7 +31,7 @@ const features = [
     title: "Palvelin- ja client-identiteetit",
     paragraphs: [
       <>
-        IRIS käyttää yksilöllisiä palvelin- ja
+        MERLIN käyttää yksilöllisiä palvelin- ja
         asiakastunnisteita. Palvelimet tunnistetaan
         serverId-tunnisteella ja IRC-asiakkaat clientId-tunnisteella.
       </>,
@@ -47,7 +47,7 @@ const features = [
     title: "Kaksisuuntainen valtuutus",
     paragraphs: [
       <>
-        IRIS sisältää palvelinten välisen autentikointi- ja
+        MERLIN sisältää palvelinten välisen autentikointi- ja
         valtuutusjärjestelmän. Se tarkistaa sekä vastaanotettujen
         että lähetettävien toimintojen käyttöoikeudet.
       </>,
@@ -63,7 +63,7 @@ const features = [
     title: "Hajautettu palvelinverkko",
     paragraphs: [
       <>
-        IRIS mahdollistaa useiden itsenäisten IRC-palvelinten
+        MERLIN mahdollistaa useiden itsenäisten IRC-palvelinten
         yhdistämisen yhteiseksi verkoksi. Palvelimet ylläpitävät
         tietoa verkon rakenteesta ja välittävät käyttäjiin
         sekä kanaviin liittyvää tilaa toisilleen.
@@ -80,7 +80,7 @@ const features = [
     title: "Viestien luotettavuuden hallinta",
     paragraphs: [
       <>
-        IRIS sisältää mekanismeja palvelinten välisen
+        MERLIN sisältää mekanismeja palvelinten välisen
         viestiliikenteen luotettavuuden ja eheyden hallintaan.
         Näihin kuuluvat yksilölliset Message ID -tunnisteet,
         viestien deduplikointi, ACK-kuittaukset ja
@@ -106,14 +106,14 @@ function Introduction() {
       <h1>Johdanto</h1>
 
       <p>
-        IRIS on Node.js-ympäristössä toteutettu IRC-palvelinohjelmisto
+        MERLIN on Node.js-ympäristössä toteutettu IRC-palvelinohjelmisto
         eli IRC-daemon. Se tarjoaa yhteensopivan rajapinnan IRC-asiakasohjelmille
-        sekä oman palvelinten väliseen viestintään tarkoitetun IRIS-S2S
+        sekä oman palvelinten väliseen viestintään tarkoitetun MERLIN-S2S
         protokollan.
       </p>
 
       <p>
-        IRISin ydintavoitteena on rakentaa oma, kevyempi ja
+        MERLINin ydintavoitteena on rakentaa oma, kevyempi ja
         helposti ymmärrettävä IRC-infrastruktuuri. Järjestelmä
         perustuu omaan protokollaan ja hajautettuun
         palvelinarkkitehtuuriin, joiden avulla itsenäiset
@@ -121,7 +121,7 @@ function Introduction() {
       </p>
 
 <p>
-  IRISin kehityksessä painotetaan oman teknologian
+  MERLINin kehityksessä painotetaan oman teknologian
  <strong> ymmärrettävyyttä, modulaarisuutta ja ylläpidettävyyttä</strong>.
   Koodirakenne on suunniteltu modulaariseksi, jolloin
   järjestelmän eri toiminnot on jaettu selkeisiin,
@@ -131,13 +131,13 @@ function Introduction() {
 </p>
      
 
-      <h2>IRISin tekniset ratkaisut</h2>
+      <h2>MERLINin tekniset ratkaisut</h2>
 
       <p>
-        IRIS ei perustu valmiiseen palvelinten väliseen
+        MERLIN ei perustu valmiiseen palvelinten väliseen
         protokollaan, vaan sen verkkokommunikaatio, palvelinten
         välinen tiedonsiirto ja hajautetun verkon toiminta
-        on rakennettu omaa IRIS-S2S-protokollaa varten.
+        on rakennettu omaa MERLIN-S2S-protokollaa varten.
       </p>
 
       <div className="Documentation_Introduction_Features">

@@ -9,7 +9,7 @@ function TransportSecurity() {
 
 <p>(kesken pahasti)</p>
   <p>
-    IRISin tietoliikenteen suojaaminen keskittyy
+    MERLINin tietoliikenteen suojaaminen keskittyy
     IRC-clientien ja palvelinten sekä palvelinten
     välisten yhteyksien salaamiseen. TLS:n avulla
     voidaan suojata verkossa siirrettävien tietojen

@@ -6,7 +6,7 @@ function DocumentationHeader() {
     <header className="documentation-header">
 
       <a href="/" className="documentation-header-logo">
-        IRIS IRCd
+        MERLIN IRCd
       </a>
 
       <span className="documentation-header-label">

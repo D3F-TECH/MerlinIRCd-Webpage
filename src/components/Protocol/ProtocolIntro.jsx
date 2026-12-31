@@ -9,8 +9,8 @@ function ProtocolIntro() {
       </div>
 
       <p>
-        IRIS-S2S on palvelinten välinen protokolla. Se ei ole IRC-clientin
-        protokolla, vaan sitä käytetään IRIS-palvelinten väliseen
+        MERLIN-S2S on palvelinten välinen protokolla. Se ei ole IRC-clientin
+        protokolla, vaan sitä käytetään MERLIN-palvelinten väliseen
         tiedonsiirtoon ja verkon synkronointiin.
       </p>
     </div>

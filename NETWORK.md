@@ -1,15 +1,15 @@
 
-# IRIS Distributed Network
+# MERLIN Distributed Network
 
 
 ```text
-                    🌸 IRIS NETWORK
+                    🌸 MERLIN NETWORK
                          │
           ┌──────────────┼──────────────┐
           │              │              │
           ▼              ▼              ▼
       ┌────────┐     ┌────────┐     ┌────────┐
-      │ iris-01│◄───►│ iris-02│◄───►│ iris-03│    + tai enemmän
+      │ MERLIN-01│◄───►│ MERLIN-02│◄───►│ MERLIN-03│    + tai enemmän
       │  IRCd  │     │  IRCd  │     │  IRCd  │
       └───┬────┘     └───┬────┘     └───┬────┘
           │              │              │
@@ -31,21 +31,21 @@
 ## Uuden palvelimen liittyminen hajautettuun verkkoon
 
 ```text
-                         🌸 IRIS NETWORK
+                         🌸 MERLIN NETWORK
                               │
               ┌───────────────┼───────────────┐
               │               │               │
               ▼               ▼               ▼
          ┌────────┐      ┌────────┐      ┌────────┐
-         │ iris-01│◄────►│ iris-02│◄────►│ iris-03│
+         │ MERLIN-01│◄────►│ MERLIN-02│◄────►│ MERLIN-03│
          └────────┘      └────────┘      └────────┘
                               ▲
                               │
-                         IRIS S2S
+                         MERLIN S2S
                               │
                               │
                          ┌────┴────┐
-                         │ iris-04 │
+                         │ MERLIN-04 │
                          │  IRCd   │
                          └────┬────┘
                               │
@@ -57,10 +57,10 @@
                          │
                          ▼
 
-              iris-01 ─ iris-02 ─ iris-03
+              MERLIN-01 ─ MERLIN-02 ─ MERLIN-03
                            │
                            │
-                        iris-04
+                        MERLIN-04
                            │
                         clients
 

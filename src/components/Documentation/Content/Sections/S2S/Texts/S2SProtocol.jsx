@@ -2,10 +2,10 @@ function S2SProtocol() {
   return (
     <section id="s2s-protocol" className="documentation-section">
 
-      <h2>IRIS-S2S-protokollan rakenne</h2>
+      <h2>MERLIN-S2S-protokollan rakenne</h2>
 
       <p>
-        IRIS-S2S on IRIS-projektia varten kehitetty oma
+        MERLIN-S2S on MERLIN-projektia varten kehitetty oma
         palvelinten välinen protokolla. Se määrittelee, miten
         palvelimet muodostavat yhteyksiä, tunnistavat viestit
         ja vaihtavat tietoa keskenään.
@@ -14,14 +14,14 @@ function S2SProtocol() {
       <p>
         Protokolla on erillinen tavallisesta IRC-asiakasprotokollasta.
         IRC-asiakas kommunikoi palvelimen kanssa IRC-komentojen avulla,
-        kun taas palvelinten välinen liikenne käyttää IRIS-S2S:n
+        kun taas palvelinten välinen liikenne käyttää MERLIN-S2S:n
         määrittelemää viestirakennetta.
       </p>
 
 <h3 id="s2s-message-structure">Viestirakenne</h3>
 
 <p>
-  IRIS-S2S-protokolla käyttää binääristä kehysrakennetta (frame).
+  MERLIN-S2S-protokolla käyttää binääristä kehysrakennetta (frame).
   Jokainen kehys koostuu 32 tavun otsakkeesta ja viestityypin
   mukaisesta payload-osasta.
 </p>

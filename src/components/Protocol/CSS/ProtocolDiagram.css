@@ -3,15 +3,9 @@
   position: relative;
   overflow: hidden;
   padding: 42px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
-  background:
-    radial-gradient(
-      circle at center,
-      rgba(88, 116, 255, 0.09),
-      transparent 55%
-    ),
-    rgba(255, 255, 255, 0.018);
+  border: 1px solid #263b55;
+  border-radius: 4px;
+  background: #080f1c;
 }
 
 .protocol-diagram::before {
@@ -19,15 +13,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(
-      rgba(255, 255, 255, 0.025) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.025) 1px,
-      transparent 1px
-    );
+    linear-gradient(rgba(91, 155, 213, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(91, 155, 213, 0.035) 1px, transparent 1px);
   background-size: 32px 32px;
   pointer-events: none;
 }
@@ -45,7 +32,7 @@
   position: relative;
   z-index: 1;
   margin-bottom: 35px;
-  color: #778092;
+  color: #829bb5;
   font-family: monospace;
   font-size: 11px;
   font-weight: 700;
@@ -73,7 +60,7 @@
 }
 
 .network-connections line {
-  stroke: rgba(111, 135, 255, 0.48);
+  stroke: #5b9bd5;
   stroke-width: 2;
   stroke-dasharray: 7 6;
   vector-effect: non-scaling-stroke;
@@ -90,17 +77,9 @@
   width: 140px;
   min-height: 135px;
   padding: 15px;
-  border: 1px solid rgba(113, 139, 255, 0.4);
-  border-radius: 16px;
-  background:
-    linear-gradient(
-      145deg,
-      rgba(91, 117, 255, 0.16),
-      rgba(91, 117, 255, 0.045)
-    );
-  box-shadow:
-    0 15px 50px rgba(0, 0, 0, 0.2),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  border: 1px solid #34516e;
+  border-radius: 4px;
+  background: #0c1726;
   transform: translate(-50%, -50%);
 }
 
@@ -117,14 +96,8 @@
 .server-node.center {
   left: 50%;
   top: 50%;
-  border-color: rgba(145, 119, 255, 0.65);
-  background:
-    linear-gradient(
-      145deg,
-      rgba(116, 91, 255, 0.2),
-      rgba(91, 117, 255, 0.07)
-    );
-  box-shadow: 0 0 35px rgba(100, 110, 255, 0.12);
+  border-color: #5b9bd5;
+  background: #132a40;
 }
 
 .server-node.bottom-left {
@@ -144,30 +117,30 @@
   width: 40px;
   height: 40px;
   margin-bottom: 10px;
-  border: 1px solid rgba(130, 151, 255, 0.35);
-  border-radius: 11px;
-  background: rgba(100, 125, 255, 0.12);
-  color: #8da1ff;
+  border: 1px solid #34516e;
+  border-radius: 3px;
+  background: #080f1c;
+  color: #75b8ed;
   font-family: monospace;
   font-size: 12px;
   font-weight: 800;
 }
 
 .server-node strong {
-  color: #eef0f8;
+  color: #e6edf5;
   font-family: monospace;
   font-size: 13px;
 }
 
 .server-node > span {
   margin-top: 4px;
-  color: #757e91;
+  color: #829bb5;
   font-size: 10px;
 }
 
 .server-node .server-status {
   margin-top: 9px;
-  color: #7cdbad;
+  color: #75b8ed;
   font-family: monospace;
   font-size: 8px;
   letter-spacing: 0.08em;
@@ -183,7 +156,7 @@
   justify-content: center;
   gap: 10px;
   margin-top: 25px;
-  color: #778092;
+  color: #829bb5;
   font-family: monospace;
   font-size: 9px;
   letter-spacing: 0.1em;
@@ -191,7 +164,7 @@
 
 .legend-line {
   width: 25px;
-  border-top: 2px dashed #7388f7;
+  border-top: 2px dashed #5b9bd5;
 }
 
 /* Protocol messages */
@@ -208,10 +181,10 @@
 
 .protocol-flow span {
   padding: 6px 8px;
-  border: 1px solid rgba(255, 255, 255, 0.07);
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.025);
-  color: #7d879c;
+  border: 1px solid #263b55;
+  border-radius: 3px;
+  background: #0b1624;
+  color: #aab8c8;
   font-family: monospace;
   font-size: 9px;
 }

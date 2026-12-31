@@ -4,9 +4,7 @@ import "./CSS/Protocol.css";
 import ProtocolDiagram from "./ProtocolDiagram.jsx";
 import ProtocolSpecs from "./ProtocolSpecs.jsx";
 import ProtocolMessages from "./ProtocolMessages.jsx";
-import ProtocolPurpose from "./ProtocolPurpose.jsx";
 import ProtocolHero from "./ProtocolHero.jsx";
-   import ProtocolIntro from "./ProtocolIntro.jsx";
 function Protocol() {
   return (
     <main id="protocol" className="protocol-page">
@@ -20,7 +18,6 @@ function Protocol() {
 
 <ProtocolDiagram />
 
-<ProtocolPurpose />
       </section>
     </main>
   );

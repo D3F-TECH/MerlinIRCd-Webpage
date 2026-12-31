@@ -12,7 +12,7 @@ function S2SNavbar() {
         </li>
 
         <li>
-          <a href={`${base}s2s-protocol`}>IRIS-S2S-protokollan rakenne</a>
+          <a href={`${base}s2s-protocol`}>MERLIN-S2S-protokollan rakenne</a>
         </li>
 
 

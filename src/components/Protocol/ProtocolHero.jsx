@@ -5,13 +5,13 @@ function ProtocolHero() {
     <section className="protocol-hero">
       <div className="protocol-hero-content">
         <div className="protocol-label">
-          IRIS NETWORK
+          MERLIN NETWORK
         </div>
 
-        <h1>IRIS S2S Protocol</h1>
+        <h1>MERLIN S2S Protocol</h1>
 
         <p>
-          Palvelinten välinen oma protokolla hajautettua IRIS-verkkoa varten.
+          Palvelinten välinen oma protokolla hajautettua MERLIN-verkkoa varten.
         </p>
 
       </div>

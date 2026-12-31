@@ -12,7 +12,7 @@ function NodeJS() {
       <h1>Node.js</h1>
 
       <p>
-        IRIS on toteutettu Node.js-ympäristössä käyttäen
+        MERLIN on toteutettu Node.js-ympäristössä käyttäen
         JavaScript-ohjelmointikieltä, joka on poikkeava ratkaisu muiden valtavirta IRC daemondien C-kielistä.
       </p>
 
@@ -88,7 +88,7 @@ function NodeJS() {
         Node.js:n runtime-ympäristölle.
       </p>
 
-      <h2>Miksi Node.js valittiin IRIS:lle?</h2>
+      <h2>Miksi Node.js valittiin MERLIN:lle?</h2>
 
       <p>
         IRC-palvelimen toiminta perustuu suurelta osin jatkuvaan
@@ -98,7 +98,7 @@ function NodeJS() {
       </p>
 
       <p>
-        IRIS:n toiminnassa merkittävä osa työstä koostuu
+        MERLIN:n toiminnassa merkittävä osa työstä koostuu
         verkkoyhteyksien odottamisesta, tapahtumien käsittelystä
         ja verkon tilan ylläpitämisestä. Tämä vastaa hyvin
         Node.js:n suunnitteluperiaatteita ja asynkronista
@@ -123,7 +123,7 @@ function NodeJS() {
   ja sen ekosysteemin opetteluun.
 </p>
 
-      <h2>Node.js:n edut IRIS:n kaltaisessa daemonissa</h2>
+      <h2>Node.js:n edut MERLIN:n kaltaisessa daemonissa</h2>
 
       <ul>
         <li>
@@ -199,18 +199,18 @@ function NodeJS() {
         voivat olla tarkoituksenmukaisempia vaihtoehtoja.
       </p>
 
-      <h2>Node.js osana IRIS:n arkkitehtuuria</h2>
+      <h2>Node.js osana MERLIN:n arkkitehtuuria</h2>
 
       <p>
-        IRIS:n tavoitteena ei ole maksimoida yksittäisen
+        MERLIN:n tavoitteena ei ole maksimoida yksittäisen
         palvelimen raakaa laskentatehoa, vaan toteuttaa
         ylläpidettävä ja laajennettava hajautettu IRC-verkko.
       </p>
 
       <p>
         Node.js tarjoaa tähän sopivan perustan. Sen päälle
-        rakennettu IRIS sisältää oman palvelinten välisen
-        IRIS-S2S-protokollan, palvelinidentiteetit,
+        rakennettu MERLIN sisältää oman palvelinten välisen
+        MERLIN-S2S-protokollan, palvelinidentiteetit,
         viestireitityksen ja hajautetun verkon tilanhallinnan.
       </p>
 
@@ -240,7 +240,7 @@ function NodeJS() {
       </p>
 
       <p>
-        IRIS:n käyttötarkoituksessa tämä on perusteltu valinta.
+        MERLIN:n käyttötarkoituksessa tämä on perusteltu valinta.
         Se mahdollistaa modernin IRC-daemonin kehittämisen
         korkeamman tason ohjelmointiympäristössä ilman,
         että palvelimen toiminnallisuus tai oma protokollakehitys

@@ -1,3 +1,4 @@
+
 .protocol-spec-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -7,37 +8,32 @@
 .protocol-spec-card {
   min-height: 100px;
   padding: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.075);
-  border-radius: 14px;
-  background:
-    linear-gradient(
-      145deg,
-      rgba(255, 255, 255, 0.045),
-      rgba(255, 255, 255, 0.018)
-    );
+  border: 1px solid #263b55;
+  border-radius: 4px;
+  background: #080f1c;
   transition:
     border-color 180ms ease,
-    transform 180ms ease,
     background 180ms ease;
 }
 
 .protocol-spec-card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(120, 145, 255, 0.25);
-  background: rgba(100, 125, 255, 0.055);
+  border-color: #5b9bd5;
+  background: #101f30;
 }
 
 .spec-name {
   display: block;
   margin-bottom: 12px;
-  color: #7f8799;
+  color: #829bb5;
   font-size: 12px;
   font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .spec-value {
   display: block;
-  color: #e9ecf5;
+  color: #e6edf5;
   font-family: "SFMono-Regular", Consolas, "Liberation Mono",
     monospace;
   font-size: 14px;

@@ -1,11 +1,11 @@
 
-# IRIS S2S Protocol
+# MERLIN S2S Protocol
 
-IRIS-S2S on palvelinten välinen protokolla, **ei** IRC-clientin protokolla..
+MERLIN-S2S on palvelinten välinen protokolla, **ei** IRC-clientin protokolla..
 
 | Ominaisuus | Arvo |
 |---|---|
-| Protokolla | IRIS-S2S |
+| Protokolla | MERLIN-S2S |
 | Tyyppi | Binääriprotokolla |
 | Header | 32 tavua |
 | Maksimi payload | 1 MB |
@@ -13,13 +13,13 @@ IRIS-S2S on palvelinten välinen protokolla, **ei** IRC-clientin protokolla..
 | ACK | Käytössä |
 | Handshake timeout | 10 s |
 | Connection queue | 1000 |
-| Server ID | `iris-01` (Jokaisella IRIS-palvelimella on oma tunnisteensa) |
+| Server ID | `MERLIN-01` (Jokaisella MERLIN-palvelimella on oma tunnisteensa) |
 | Server role | `hub` |
 | Message ID | Käytössä |
 | Multi-server | Käytössä |
 | Channel sync | Käytössä |
-| CLIENT-propagointi | esim. `iris-03 → iris-02 → iris-01` |
-| Käyttötarkoitus | Hajautettu IRIS-verkko |
+| CLIENT-propagointi | esim. `MERLIN-03 → MERLIN-02 → MERLIN-01` |
+| Käyttötarkoitus | Hajautettu MERLIN-verkko |
 
 
 ### Viestityypit
@@ -45,13 +45,13 @@ Viestityypeistä tällä hetkellä:
 
 ```text
 
-                    IRIS S2S PROTOCOL
+                    MERLIN S2S PROTOCOL
                            │
                            │
              ┌─────────────┴─────────────┐
              │                           │
         ┌────▼────┐                 ┌────▼────┐
-        │ iris-01 │                 │ iris-02 │
+        │ MERLIN-01 │                 │ MERLIN-02 │
         │  IRCd   │                 │  IRCd   │
         └────┬────┘                 └────┬────┘
              │                            │

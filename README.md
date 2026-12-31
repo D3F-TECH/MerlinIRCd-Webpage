@@ -1,25 +1,25 @@
-# 🌸 IRIS IRCd Webpage
+# 🌸 MERLIN IRCd Webpage
 
 <p align="center">
 
- <a href="https://iris.codetar.fi">IRIS WEBPAGE</a> 
+ <a href="https://MERLIN.codetar.fi">MERLIN WEBPAGE</a> 
 &nbsp;&nbsp;·&nbsp;&nbsp; <a href="LICENSE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
- <a href="https://iris.codetar.fi">IRIS WEBPAGE</a> 
+ <a href="https://MERLIN.codetar.fi">MERLIN WEBPAGE</a> 
 &nbsp;&nbsp;·&nbsp;&nbsp; <a href="./LICENCE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
-<a href="./NETWORK.md">IRIS DISTRIBUTED NETWORK</a> &nbsp;&nbsp;·&nbsp;&nbsp;
- <a href="./PROTOCOL.md">IRIS S2S PROTOCOL</a>
+<a href="./NETWORK.md">MERLIN DISTRIBUTED NETWORK</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+ <a href="./PROTOCOL.md">MERLIN S2S PROTOCOL</a>
   <a href="./SANASTO.md">SANASTO</a>
   </p>
 
 
 > **Classic IRC on the outside.  
-> IRIS Protocol on the inside.**
+> MERLIN Protocol on the inside.**
 
 
-Sivusto esittelee **IRIS IRC -projektin**, johon kuuluvat **IRIS IRCd, IRIS S2S -protokolla** sekä niiden muodostama hajautettu **IRIS-verkkoarkkitehtuuri**.
+Sivusto esittelee **MERLIN IRC -projektin**, johon kuuluvat **MERLIN IRCd, MERLIN S2S -protokolla** sekä niiden muodostama hajautettu **MERLIN-verkkoarkkitehtuuri**.
 
 
-IRIS on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa perinteinen IRC yhdistyy moderniin hajautettuun verkkorakenteeseen IRIS S2S -protokollan ja sitä hyödyntävän verkkokerroksen kautta.
+MERLIN on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa perinteinen IRC yhdistyy moderniin hajautettuun verkkorakenteeseen MERLIN S2S -protokollan ja sitä hyödyntävän verkkokerroksen kautta.
 
 ## Projektin nykytila
 
@@ -51,7 +51,7 @@ IRIS on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa
                             │
                             ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                              IRIS IRCd                                       │
+│                              MERLIN IRCd                                       │
 │                                                                              │
 │                         Classic IRC Protocol                                 │
 │                                                                              │
@@ -91,11 +91,11 @@ IRIS on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa
 │                 │                 │                 │                        │
 │                 ▼                 ▼                 ▼                        │
 │          ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐    │
-│          │   SERVICES   │  │ OBSERVABILITY│  │       IRIS S2S            │    │
+│          │   SERVICES   │  │ OBSERVABILITY│  │       MERLIN S2S            │    │
 │          │              │  │              │  │                          │    │
 │          │ NickServ     │  │ Logging      │  │ Link Manager             │    │
 │          │ ChanServ     │  │ Metrics      │  │ S2S Connections           │    │
-│          │ Oper/Admin   │  │ Telemetry    │  │ IRIS Protocol            │    │
+│          │ Oper/Admin   │  │ Telemetry    │  │ MERLIN Protocol            │    │
 │          │ Future       │  │ Health       │  │ Handshake                 │    │
 │          └──────────────┘  └──────────────┘  │ Authentication             │    │
 │                                              │ Capability negotiation     │    │
@@ -103,21 +103,21 @@ IRIS on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa
 │                                              └──────────────┬────────────┘    │
 └─────────────────────────────────────────────────────────────┼────────────────┘
                                                               │
-                                                              │ IRIS Protocol
+                                                              │ MERLIN Protocol
                                                               ▼
                               ┌───────────────────────────────────────────────┐
-                              │                 IRIS NETWORK                  │
+                              │                 MERLIN NETWORK                  │
                               │                                               │
                               │       ┌────────────┐      ┌────────────┐      │
-                              │       │  IRIS IRC  │◄────►│  IRIS IRC  │      │
-                              │       │  SERVER A  │ IRIS│  SERVER B  │      │
+                              │       │  MERLIN IRC  │◄────►│  MERLIN IRC  │      │
+                              │       │  SERVER A  │ MERLIN│  SERVER B  │      │
                               │       └──────┬─────┘      └──────┬─────┘      │
                               │              │                    │           │
-                              │              │       IRIS        │           │
+                              │              │       MERLIN        │           │
                               │              └──────────┬─────────┘           │
                               │                         ▼                     │
                               │                  ┌────────────┐               │
-                              │                  │  IRIS IRC  │               │
+                              │                  │  MERLIN IRC  │               │
                               │                  │  SERVER C  │               │
                               │                  └────────────┘               │
                               └───────────────────────────────────────────────┘

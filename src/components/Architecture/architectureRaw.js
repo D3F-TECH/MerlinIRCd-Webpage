@@ -20,7 +20,7 @@ const architectureRaw = `
                             │
                             ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                              IRIS IRCd                                       │
+│                              MERLIN IRCd                                       │
 │                                                                              │
 │                         Classic IRC Protocol                                 │
 │                                                                              │
@@ -60,11 +60,11 @@ const architectureRaw = `
 │                 │                 │                 │                        │
 │                 ▼                 ▼                 ▼                        │
 │          ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐    │
-│          │   SERVICES   │  │ OBSERVABILITY│  │       IRIS S2S            │    │
+│          │   SERVICES   │  │ OBSERVABILITY│  │       MERLIN S2S            │    │
 │          │              │  │              │  │                          │    │
 │          │ NickServ     │  │ Logging      │  │ Link Manager             │    │
 │          │ ChanServ     │  │ Metrics      │  │ S2S Connections           │    │
-│          │ Oper/Admin   │  │ Telemetry    │  │ IRIS Protocol            │    │
+│          │ Oper/Admin   │  │ Telemetry    │  │ MERLIN Protocol            │    │
 │          │ Future       │  │ Health       │  │ Handshake                 │    │
 │          └──────────────┘  └──────────────┘  │ Authentication             │    │
 │                                              │ Capability negotiation     │    │
@@ -72,21 +72,21 @@ const architectureRaw = `
 │                                              └──────────────┬────────────┘    │
 └─────────────────────────────────────────────────────────────┼────────────────┘
                                                               │
-                                                              │ IRIS Protocol
+                                                              │ MERLIN Protocol
                                                               ▼
                               ┌───────────────────────────────────────────────┐
-                              │                 IRIS NETWORK                  │
+                              │                 MERLIN NETWORK                  │
                               │                                               │
                               │       ┌────────────┐      ┌────────────┐      │
-                              │       │  IRIS IRC  │◄────►│  IRIS IRC  │      │
-                              │       │  SERVER A  │ IRIS│  SERVER B  │      │
+                              │       │  MERLIN IRC  │◄────►│  MERLIN IRC  │      │
+                              │       │  SERVER A  │ MERLIN│  SERVER B  │      │
                               │       └──────┬─────┘      └──────┬─────┘      │
                               │              │                    │           │
-                              │              │       IRIS        │           │
+                              │              │       MERLIN        │           │
                               │              └──────────┬─────────┘           │
                               │                         ▼                     │
                               │                  ┌────────────┐               │
-                              │                  │  IRIS IRC  │               │
+                              │                  │  MERLIN IRC  │               │
                               │                  │  SERVER C  │               │
                               │                  └────────────┘               │
                               └───────────────────────────────────────────────┘

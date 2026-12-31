@@ -141,10 +141,10 @@ function IRC() {
       </p>
 
 
-      <article className="Documentation_IRC_Feature Documentation_IRC_IRIS">
+      <article className="Documentation_IRC_Feature Documentation_IRC_MERLIN">
   
         <p>
-          IRIS on Suomessa kehitetty IRC-daemon, jonka
+          MERLIN on Suomessa kehitetty IRC-daemon, jonka
           palvelinarkkitehtuuri ja palvelinten välinen
           tiedonsiirto perustuvat omaan teknologiaan.
           Se ei ole olemassa olevan IRC-daemonin uudelleenpaketointi
@@ -152,9 +152,9 @@ function IRC() {
         </p>
 
         <p>
-          IRIS käyttää omaa binääristä IRIS Frame Protocol
+          MERLIN käyttää omaa binääristä MERLIN Frame Protocol
           -viestikehystä ja TLV-koodausta. Sen päälle rakennettu
-          IRIS-S2S vastaa palvelinten välisestä autentikoinnista,
+          MERLIN-S2S vastaa palvelinten välisestä autentikoinnista,
           valtuutuksesta, palvelintopologiasta, käyttäjien
           propagoinnista, viestireitityksestä ja kanavien
           tilan synkronoinnista.
@@ -175,13 +175,13 @@ function IRC() {
         Perinteiset IRC-daemonit ovat pääosin C- tai
         C++-kielellä toteutettuja. Myös Go on noussut
         modernien IRC-palvelinten toteutuskieleksi.
-        IRIS tuo tähän rinnalle Node.js- ja JavaScript-pohjaisen
+        MERLIN tuo tähän rinnalle Node.js- ja JavaScript-pohjaisen
         toteutuksen, jossa myös palvelinten välinen
         binäärinen protokolla on kehitetty itsenäisesti.
       </p>
 
       <p>
-        IRISin tavoitteena ei ole jäljitellä olemassa olevien
+        MERLINin tavoitteena ei ole jäljitellä olemassa olevien
         daemonien arkkitehtuuria, vaan tarjota oma,
         modulaarinen ja ymmärrettävä vaihtoehto hajautetun
         IRC-infrastruktuurin rakentamiseen.

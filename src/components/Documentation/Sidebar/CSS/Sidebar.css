@@ -1,4 +1,4 @@
-.iris-documentation-sidebar {
+.MERLIN-documentation-sidebar {
   width: 250px;
   min-width: 250px;
   padding: 30px 20px;
@@ -7,11 +7,11 @@
   border-right: 1px solid #292929;
 }
 
-.iris-documentation-menu-toggle {
+.MERLIN-documentation-menu-toggle {
   display: none;
 }
 
-.iris-documentation-nav {
+.MERLIN-documentation-nav {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -19,7 +19,7 @@
   counter-reset: documentation-section;
 }
 
-.iris-documentation-nav a {
+.MERLIN-documentation-nav a {
   display: block;
   padding: 10px 12px;
 
@@ -33,7 +33,7 @@
   counter-increment: documentation-section;
 }
 
-.iris-documentation-nav a::before {
+.MERLIN-documentation-nav a::before {
   content: counter(documentation-section, decimal-leading-zero);
   margin-right: 12px;
 
@@ -41,7 +41,7 @@
   font-size: 11px;
 }
 
-.iris-documentation-nav a:hover {
+.MERLIN-documentation-nav a:hover {
   color: #ffffff;
   background: #202020;
 }
@@ -49,7 +49,7 @@
 
 @media (max-width: 700px) {
 
-  .iris-documentation-sidebar {
+  .MERLIN-documentation-sidebar {
     position: relative;
     z-index: 1001;
 
@@ -61,7 +61,7 @@
     border-bottom: 1px solid #292929;
   }
 
-  .iris-documentation-menu-toggle {
+  .MERLIN-documentation-menu-toggle {
     width: 100%;
     padding: 16px 20px;
 
@@ -78,7 +78,7 @@
     cursor: pointer;
   }
 
-  .iris-documentation-nav {
+  .MERLIN-documentation-nav {
     position: absolute;
     top: 100%;
     left: 0;
@@ -95,11 +95,11 @@
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
   }
 
-  .iris-documentation-sidebar.is-open .iris-documentation-nav {
+  .MERLIN-documentation-sidebar.is-open .MERLIN-documentation-nav {
     display: flex;
   }
 
-  .iris-documentation-nav a {
+  .MERLIN-documentation-nav a {
     padding: 12px;
   }
 }

@@ -70,7 +70,7 @@ const observability = [
 const s2sFeatures = [
   'Link Manager',
   'S2S Connections',
-  'IRIS Protocol',
+  'MERLIN Protocol',
   'Handshake',
   'Authentication',
   'Capability negotiation',
@@ -79,21 +79,21 @@ const s2sFeatures = [
 
 const networkServers = [
   {
-    name: 'IRIS SERVER A',
+    name: 'MERLIN SERVER A',
     type: 'NETWORK NODE',
-    description: 'IRIS IRC Server',
+    description: 'MERLIN IRC Server',
     variant: 'server'
   },
   {
-    name: 'IRIS SERVER B',
+    name: 'MERLIN SERVER B',
     type: 'NETWORK NODE',
-    description: 'IRIS IRC Server',
+    description: 'MERLIN IRC Server',
     variant: 'server'
   },
   {
-    name: 'IRIS SERVER C',
+    name: 'MERLIN SERVER C',
     type: 'NETWORK NODE',
-    description: 'IRIS IRC Server',
+    description: 'MERLIN IRC Server',
     variant: 'server'
   }
 ];
@@ -126,12 +126,8 @@ function Architecture() {
     <section id="architecture" className="architecture">
 
       <div className="architecture__header">
-        <span className="architecture__eyebrow">
-          🌐 IRIS SYSTEM ARCHITECTURE
-        </span>
-
         <h2 className="architecture__title">
-          Inside <span>IRC IRIS</span>
+        <span> ARCHITECTURE</span>
         </h2>
 
         <p className="architecture__description">
@@ -213,13 +209,13 @@ Klassisista IRC-asiakasohjelmista hajautettuun palvelimien väliseen (server-to-
       </div>
 
 
-      {/* IRIS IRCd */}
+      {/* MERLIN IRCd */}
 
       <div className="architecture__ircd">
 
         <div className="architecture__ircd-header">
           <span className="architecture__ircd-label">
-            IRIS IRCd
+            MERLIN IRCd
           </span>
 
           <span className="architecture__ircd-protocol">
@@ -373,7 +369,7 @@ Klassisista IRC-asiakasohjelmista hajautettuun palvelimien väliseen (server-to-
           <div className="architecture__destination architecture__destination--s2s">
 
             <div className="architecture__destination-title">
-              IRIS S2S
+              MERLIN S2S
             </div>
 
             {s2sFeatures.map((feature) => (
@@ -392,7 +388,7 @@ Klassisista IRC-asiakasohjelmista hajautettuun palvelimien väliseen (server-to-
       {/* S2S NETWORK */}
 
       <div className="architecture__connector architecture__connector--large">
-        <span>IRIS Protocol</span>
+        <span>MERLIN Protocol</span>
         <strong>↓</strong>
       </div>
 
@@ -400,12 +396,12 @@ Klassisista IRC-asiakasohjelmista hajautettuun palvelimien väliseen (server-to-
       <div className="architecture__network">
 
         <div className="architecture__section-label">
-          IRIS NETWORK
+          MERLIN NETWORK
         </div>
 
         <p className="architecture__network-description">
-          Distributed IRIS IRC servers connected through the
-          IRIS server-to-server protocol.
+          Distributed MERLIN IRC servers connected through the
+          MERLIN server-to-server protocol.
         </p>
 
         <div className="architecture__network-servers">

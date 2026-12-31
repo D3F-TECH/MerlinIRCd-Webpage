@@ -22,13 +22,13 @@ const components = [
   // Observability
   ['Observability', 'Lokitus, mittarit, telemetria ja palvelimen toiminnan seuranta'],
 
-  // IRIS S2S
+  // MERLIN S2S
   ['S2S Manager', 'Palvelinten välisten yhteyksien ja S2S-toimintojen koordinointi'],
   ['S2S Connection Management', 'Palvelinten välisten yhteyksien muodostaminen, ylläpito ja elinkaaren hallinta'],
-  ['IRIS-S2S Protocol Layer', 'Palvelinten välisen protokollan viestirakenteet, koodaus, dekoodaus ja kehysten käsittely'],
+  ['MERLIN-S2S Protocol Layer', 'Palvelinten välisen protokollan viestirakenteet, koodaus, dekoodaus ja kehysten käsittely'],
   ['S2S Authentication & Handshake', 'Palvelinten tunnistaminen ja yhteyden muodostamiseen liittyvä kättely'],
   ['S2S Synchronization', 'Käyttäjä- ja kanavatietojen synkronointi palvelinten välillä'],
-  ['S2S Routing', 'Käyttäjien ja kanavien viestien välittäminen IRIS-verkon palvelinten välillä']
+  ['S2S Routing', 'Käyttäjien ja kanavien viestien välittäminen MERLIN-verkon palvelinten välillä']
 ];
 
   return (
@@ -38,7 +38,7 @@ const components = [
       <h1>Järjestelmäarkkitehtuuri</h1>
 
       <p>
-        Tässä osiossa esitellään IRIS IRCd:n tekninen arkkitehtuuri,
+        Tässä osiossa esitellään MERLIN IRCd:n tekninen arkkitehtuuri,
         ohjelmiston sisäinen rakenne sekä keskeiset järjestelmäkomponentit
         ja niiden väliset riippuvuudet.
       </p>

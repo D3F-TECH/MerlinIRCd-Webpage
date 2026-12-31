@@ -8,7 +8,7 @@ function IRCRoles() {
 
       <p>
         IRC-kanavilla käyttäjillä voi olla erilaisia rooleja, jotka
-        määrittävät heidän oikeutensa kanavan toimintoihin. IRIS käyttää
+        määrittävät heidän oikeutensa kanavan toimintoihin. MERLIN käyttää
         operaattori- ja voice-oikeuksia kanavien hallintaan ja
         viestintäoikeuksien määrittämiseen.
       </p>

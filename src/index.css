@@ -11,28 +11,28 @@
   color: #fdf4ff;
   background: #08040f;
 
-  --iris-bg: #08040f;
-  --iris-bg-soft: #100719;
-  --iris-surface: #160a20;
+  --MERLIN-bg: #08040f;
+  --MERLIN-bg-soft: #100719;
+  --MERLIN-surface: #160a20;
 
-  --iris-purple: #7c3aed;
-  --iris-violet: #9333ea;
-  --iris-magenta: #d946ef;
-  --iris-pink: #ec4899;
-  --iris-light-pink: #f9a8d4;
+  --MERLIN-blue: #3abaed;
+ --MERLIN-blue2: #334eea;
+  --MERLIN-blue3: #468aef;
+  --MERLIN-blue4: #4866ec;
+  --MERLIN-blue5: #a8dff9;
 
-  --iris-text: #fdf4ff;
-  --iris-text-soft: #c9b8d5;
-  --iris-border: rgba(236, 72, 153, 0.22);
+  --MERLIN-text: #fdf4ff;
+  --MERLIN-text-soft: #c9b8d5;
+  --MERLIN-border: rgba(236, 72, 153, 0.22);
 
-  --iris-gradient:
-    linear-gradient(
-      135deg,
-      #7c3aed 0%,
-      #a855f7 35%,
-      #d946ef 65%,
-      #ec4899 100%
-    );
+--MERLIN-gradient:
+  linear-gradient(
+    135deg,
+    #1d4ed8 0%,
+    #2563eb 35%,
+    #0ea5e9 65%,
+    #06b6d4 100%
+  );
 
   color-scheme: dark;
 }
@@ -49,18 +49,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background:
-    radial-gradient(
-      circle at 15% 10%,
-      rgba(124, 58, 237, 0.18),
-      transparent 32%
-    ),
-    radial-gradient(
-      circle at 85% 25%,
-      rgba(236, 72, 153, 0.12),
-      transparent 30%
-    ),
-    var(--iris-bg);
+  background: linear-gradient(180deg, #000000 0%, #080f1c 100%);
 }
 
 button,
@@ -74,6 +63,6 @@ a {
 }
 
 ::selection {
-  background: rgba(217, 70, 239, 0.4);
+  background: rgba(70, 149, 239, 0.4);
   color: #fff;
 }

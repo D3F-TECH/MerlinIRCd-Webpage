@@ -1,19 +1,19 @@
-function IRISServerCommunication() {
+function MERLINServerCommunication() {
   return (
     <>
       <h2 id="irc-server-communication">Palvelinten välinen viestintä</h2>
 
       <p>
-        IRIS tukee useamman IRC-palvelimen muodostamaa verkkoa,
-        jossa palvelimet vaihtavat tietoja keskenään IRIS-S2S-protokollan
+        MERLIN tukee useamman IRC-palvelimen muodostamaa verkkoa,
+        jossa palvelimet vaihtavat tietoja keskenään MERLIN-S2S-protokollan
         avulla. Palvelinten välinen viestintä mahdollistaa käyttäjien
         ja kanavien toiminnan myös palvelinrajat ylittävässä verkossa.
       </p>
 
-      <h3 id="irc-s2s-protocol">IRIS-S2S-protokolla</h3>
+      <h3 id="irc-s2s-protocol">MERLIN-S2S-protokolla</h3>
 
       <p>
-        IRIS-S2S on IRIS-projektissa kehitetty oma palvelinten välinen
+        MERLIN-S2S on MERLIN-projektissa kehitetty oma palvelinten välinen
         viestintäprotokolla. Sen avulla palvelimet muodostavat yhteyksiä
         ja vaihtavat verkon toiminnan edellyttämiä tapahtuma- ja tilatietoja.
       </p>
@@ -49,4 +49,4 @@ function IRISServerCommunication() {
   );
 }
 
-export default IRISServerCommunication;
+export default MERLINServerCommunication;

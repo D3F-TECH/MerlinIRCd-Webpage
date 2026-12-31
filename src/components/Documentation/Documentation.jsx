@@ -10,18 +10,18 @@ function Documentation() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <section className="iris-documentation">
+    <section className="MERLIN-documentation">
 
       <DocumentationHeader />
 
-      <div className="iris-documentation-layout">
+      <div className="MERLIN-documentation-layout">
 
         <DocumentationSidebar
           menuOpen={menuOpen}
           setMenuOpen={setMenuOpen}
         />
 
-        <main className="iris-documentation-main">
+        <main className="MERLIN-documentation-main">
           <DocumentationContent />
         </main>
 

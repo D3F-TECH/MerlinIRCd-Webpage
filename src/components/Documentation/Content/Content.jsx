@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Introduction from './Sections/Introduction/Introduction.jsx';
 import Security from './Sections/Security/Security.jsx';
 import IRC from './Sections/IRC/main.jsx';
-import IRISS2S from './Sections/IRIS-S2S/main.jsx';
+import S2S from './Sections/S2S/main.jsx';
 import Architecture from './Sections/Architecture/main.jsx';
 import IrcDaemonds from './Sections/IrcDaemonds/main.jsx';
 import NodeJS from './Sections/NodeJS/main.jsx';
@@ -15,7 +15,7 @@ const documentationSections = {
   introduction: Introduction,
   security: Security,
   irc: IRC,
-  iris_s2s: IRISS2S,
+  s2s: S2S,
   architecture: Architecture,
   irc_daemonds: IrcDaemonds,
   'node-js': NodeJS

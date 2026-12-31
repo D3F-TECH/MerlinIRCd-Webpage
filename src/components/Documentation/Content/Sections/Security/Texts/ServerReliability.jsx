@@ -26,7 +26,7 @@ function ServerReliability() {
       </p>
       <p>
         Yhteyksien aikakatkaisuilla havaitaan tilanteet, joissa
-        yhteys ei enää vastaa odotetulla tavalla. IRIS-S2S käyttää
+        yhteys ei enää vastaa odotetulla tavalla. MERLIN-S2S käyttää
         Heartbeat-mekanismia yhteyden elossaolon valvontaan.
         Jos yhteys ei vastaa määräajassa, se voidaan käsitellä
         aikakatkaistuna yhteytenä.
@@ -46,11 +46,11 @@ function ServerReliability() {
 
       <p>
         Liikenteen rajoittamisella pyritään estämään liian suuren
-        viestimäärän aiheuttama kuormitus. IRIS-S2S-yhteyksissä
+        viestimäärän aiheuttama kuormitus. MERLIN-S2S-yhteyksissä
         liikenteen määrää valvotaan yhteyskohtaisesti.
       </p>
       <p>
-        IRIS-S2S-yhteyksissä vastaanotettavien kehysten määrää
+        MERLIN-S2S-yhteyksissä vastaanotettavien kehysten määrää
         rajoitetaan yhteyskohtaisella liikenteen seurannalla.
         Vastaanotettujen kehysten määrää tarkastellaan aikaväleittäin,
         ja yhdelle yhteydelle on asetettu enimmäisrajaksi
@@ -87,7 +87,7 @@ function ServerReliability() {
 <h3>Muistissa säilytettävän tilan rajoittaminen</h3>
 
 <p>
-  IRIS rajoittaa S2S-yhteyksissä muistissa ylläpidettävien
+  MERLIN rajoittaa S2S-yhteyksissä muistissa ylläpidettävien
   tietojen määrää. Esimerkiksi käsittelemättömien ACK-kuittausten
   ja vastaanotettujen viestitunnisteiden määrälle on asetettu
   ylärajat.
@@ -128,7 +128,7 @@ function ServerReliability() {
 </p>
 
 <p>
-  IRIS-S2S sisältää mekanismeja yhteyden katkeamisen
+  MERLIN-S2S sisältää mekanismeja yhteyden katkeamisen
   havaitsemiseen ja yhteyden uudelleenmuodostamiseen.
   Heartbeat-mekanismilla seurataan yhteyden toimintaa,
   ja Timeout-mekanismi mahdollistaa vastaamattoman

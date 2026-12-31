@@ -6,7 +6,7 @@ function IRCMessaging() {
 
       <p>
         IRC mahdollistaa reaaliaikaisen viestinnän käyttäjien välillä
-        sekä yhteisillä kanavilla. IRIS välittää viestit IRC-protokollan
+        sekä yhteisillä kanavilla. MERLIN välittää viestit IRC-protokollan
         mukaisilla komennoilla.
       </p>
 

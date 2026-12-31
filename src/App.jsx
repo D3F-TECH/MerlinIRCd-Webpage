@@ -5,9 +5,6 @@ const Hero = lazy(() => import('./components/Hero/Hero'));
 const Architecture = lazy(() => import('./components/Architecture/Architecture.jsx'));
 const Protocol = lazy(() => import('./components/Protocol/Protocol.jsx'));
 const FeatureGrid = lazy(() => import('./components/FeatureGrid/FeatureGrid'));
-const ProjectImages = lazy(() => import('./components/ProjectImages/ProjectImages.jsx'));
-const Licence = lazy(() => import('./components/Licence/Licence.jsx'));
-const Sanasto = lazy(() => import('./components/Sanasto/Sanasto.jsx'));
 const Footer2 = lazy(() => import('./components/Footer/Footer2.jsx'));
 
 const Documentation = lazy(() =>
@@ -57,12 +54,9 @@ function App() {
           ) : (
             <>
               <Hero />
-              <FeatureGrid />
+{/*              <FeatureGrid />*/}
               <Architecture />
               <Protocol />
-              <ProjectImages />
-              <Sanasto />
-              <Licence />
             </>
           )}
         </main>

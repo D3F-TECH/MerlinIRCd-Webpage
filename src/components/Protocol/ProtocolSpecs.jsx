@@ -3,7 +3,7 @@ import "./CSS/ProtocolSpecs.css";
 function ProtocolSpecs({ }) {
 
 const protocolInfo = [
-  ["Protokolla", "IRIS-S2S"],
+  ["Protokolla", "MERLIN-S2S"],
   ["Tyyppi", "Binääriprotokolla"],
   ["Header", "32 tavua"],
   ["Maksimi payload", "1 MB"],
@@ -11,13 +11,13 @@ const protocolInfo = [
   ["ACK", "Käytössä"],
   ["Handshake timeout", "10 s"],
   ["Connection queue", "1000"],
-  ["Server ID", "iris-01"],
+  ["Server ID", "MERLIN-01"],
   ["Server role", "hub"],
   ["Message ID", "Käytössä"],
   ["Multi-server", "Käytössä"],
   ["Channel sync", "Käytössä"],
-  ["CLIENT-propagointi", "iris-03 → iris-02 → iris-01"],
-  ["Käyttötarkoitus", "Hajautettu IRIS-verkko"],
+  ["CLIENT-propagointi", "MERLIN-03 → MERLIN-02 → MERLIN-01"],
+  ["Käyttötarkoitus", "Hajautettu MERLIN-verkko"],
 ];
 
   return (
