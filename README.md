@@ -1,13 +1,42 @@
-# MerlinIRCd Webpage
+<p align="center">
+  <img src="./src/assets//logo2.png" width="300">
+  <p align="center">Internet Relay Chat Daemon Webpage</p>
+</p>
+<p align="center">
+  <a href="https://MERLIN.codetar.fi" style="
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #0c1726;
+    border: 1px solid #5b9bd5;
+    border-radius: 4px;
+    color: #75b8ed;
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+  ">
+    OPEN MERLINIRCD WEBPAGE →
+  </a>
+</p>
+</p>
+
+<!-- TOC START -->
+
+## Sisällysluettelo
+- [Intro](#intro)
+- [Arkkitehtuuri](#arkkitehtuuri)
+- [Lisenssi](#lisenssi)
+<!-- TOC END -->
+# Intro
 
 <p align="center">
 
- <a href="https://MERLIN.codetar.fi">MERLIN WEBPAGE</a> 
-&nbsp;&nbsp;·&nbsp;&nbsp; <a href="LICENSE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
-  </p>
 
 Sivusto esittelee **MERLIN IRCd** eli IRC-daemondin, **oman S2S -protokolla** sekä niiden muodostaman **hajautettu verkkoarkkitehtuuri** kokonaisuuden.
 
+
+# Arkkitehtuuri
 
 ```text
                                       IRC CLIENTS
@@ -114,3 +143,6 @@ Sivusto esittelee **MERLIN IRCd** eli IRC-daemondin, **oman S2S -protokolla** se
       └─────────────┘      └─────────────┘      └─────────────┘
 
 ```
+# LISENSSI
+
+- [LICENSE](./LICENSE.md)
