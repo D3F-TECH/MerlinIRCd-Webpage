@@ -131,8 +131,8 @@ function Architecture() {
         </h2>
 
         <p className="architecture__description">
-Klassisista IRC-asiakasohjelmista hajautettuun palvelimien väliseen (server-to-server) verkkoon.
- Jokaisella tasolla on määritelty vastuualueensa.
+MerlinIRCd rakentuu perinteisen IRC-arkkitehtuurin pohjalle,
+ jossa IRC-asiakasohjelmat liittyvät palvelimiin ja palvelimet muodostavat keskenään hajautetun server-to-server-verkon (S2S).
 
         </p>
 
@@ -434,10 +434,6 @@ Klassisista IRC-asiakasohjelmista hajautettuun palvelimien väliseen (server-to-
 
         <div className="architecture__section-label">
           PERSISTENCE / INFRASTRUCTURE
-        </div>
-
-        <div className="architecture__future-label">
-          Tulevaisuudessa (jos on motivaatiota ja kiinnostusta)
         </div>
 
         <div className="architecture__future-grid">
